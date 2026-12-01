@@ -1,0 +1,14 @@
+C:\Users\college\Desktop\Новая папка (2)\bin\Debug\net8.0\Новая папка (2).exe
+C:\Users\college\Desktop\Новая папка (2)\bin\Debug\net8.0\Новая папка (2).deps.json
+C:\Users\college\Desktop\Новая папка (2)\bin\Debug\net8.0\Новая папка (2).runtimeconfig.json
+C:\Users\college\Desktop\Новая папка (2)\bin\Debug\net8.0\Новая папка (2).dll
+C:\Users\college\Desktop\Новая папка (2)\bin\Debug\net8.0\Новая папка (2).pdb
+C:\Users\college\Desktop\Новая папка (2)\obj\Debug\net8.0\Новая папка (2).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\college\Desktop\Новая папка (2)\obj\Debug\net8.0\Новая папка (2).AssemblyInfoInputs.cache
+C:\Users\college\Desktop\Новая папка (2)\obj\Debug\net8.0\Новая папка (2).AssemblyInfo.cs
+C:\Users\college\Desktop\Новая папка (2)\obj\Debug\net8.0\Новая папка (2).csproj.CoreCompileInputs.cache
+C:\Users\college\Desktop\Новая папка (2)\obj\Debug\net8.0\Новая папка (2).dll
+C:\Users\college\Desktop\Новая папка (2)\obj\Debug\net8.0\refint\Новая папка (2).dll
+C:\Users\college\Desktop\Новая папка (2)\obj\Debug\net8.0\Новая папка (2).pdb
+C:\Users\college\Desktop\Новая папка (2)\obj\Debug\net8.0\Новая папка (2).genruntimeconfig.cache
+C:\Users\college\Desktop\Новая папка (2)\obj\Debug\net8.0\ref\Новая папка (2).dll
